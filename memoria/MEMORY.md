@@ -76,3 +76,5 @@
 - [[renders-longos]]: long renders run in the cloud right away (Vítor 2026-11-19); ask again after 30 days.
 - [[video-ruanda]]: Ruanda school group video (not his group), documentary style, modular segments; full v1 delivered 2026-11-24; no re-recordings, fix facts on screen.
 - [[feedback-transcricao-groq]]: ALWAYS transcribe with Groq API (instant); key in ruanda/trabalho/.env.
+- [[cafran-idiomas-direcao]]: CAFRAN Idiomas (Paulo's English lessons) wants motion that illustrates speech, paper/collage refs; direction in clientes/cafran-idiomas/DIRECAO.md.
+- [[voz-gravacao-caseira]]: estudio/editor/pipeline/voz.py measures and fixes phone-mic voice (low, hiss, hum); montar.py --voz auto.

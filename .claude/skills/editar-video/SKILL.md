@@ -20,7 +20,7 @@ lido), escreve o `roteiro-visual.json` e revisa quadros-chave. Nunca leia mídia
    Vídeo novo: rode a skill `pesquisa-proativa` antes da direção (referências medidas em `projeto/referencias.md`).
 2. **Limpeza.** `python3 estudio/editor/pipeline/limpar.py <pasta> --ritmo anuncio|conteudo|aula [--termos "Marca,Nome"]`.
    Leia `projeto/cortes.md` e confira tomadas e pedidos de corte; sugestões (`aplicar=false`) você decide pelo
-   sentido. Mudou algo em `cortes.json`: rode `montar.py` e `enquadrar.py`. Detalhes: `references/limpeza.md`.
+   sentido. Mudou algo em `cortes.json`: rode `montar.py` e `enquadrar.py`. Detalhes: `references/limpeza.md`. Gravação de celular com voz baixa, chiado ou zumbido: `montar.py <projeto> --voz auto` (mede e trata; ver `pipeline/voz.py`).
 3. **Roteiro visual.** Escreva `projeto/roteiro-visual.json` a partir da fala real (`projeto/base-palavras.json`,
    ou a versão legível que você gerar dela). Uma ideia por cena, cada elemento preso à palavra em que é dito.
    Formato, elementos e regras: `references/roteiro-visual.md`. A direção de cada estilo está na skill dele:
