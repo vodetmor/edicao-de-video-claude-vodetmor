@@ -42,6 +42,7 @@ Buscas:
 | @notdwd | "Pare de pedir pro Opus inventar motion do zero": direção criativa primeiro | 959 | https://x.com/notdwd/status/2104401208958230764 |
 | @notiansans | Prompt Opus 5.5 + Runway MCP | 581 | https://x.com/notiansans/status/2104676565829505527 |
 | @condzxyz | (PT-BR) Vídeo para viralizar SaaS com 1 prompt, Opus 5.5 Max Effort | 458 | https://x.com/condzxyz/status/2103570367763882199 |
+| @Yarad_ai | Cinetic Studio: skill open source de motion design para agente (brief → filme com música, SFX e fonte editável). Ver `cinetic-studio.md` | 311 | https://x.com/Yarad_ai/status/2134301102774399208 |
 
 ## Prompts completos salvos
 - `prompt-leonabboud.md`
